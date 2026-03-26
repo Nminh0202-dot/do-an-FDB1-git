@@ -1,0 +1,11 @@
+# Chặn các file dữ liệu nặng không đẩy lên GitHub
+data/
+models/*.pkl
+models/*.h5
+
+# Chặn các file rác của Python và hệ thống
+__pycache__/
+.venv/
+env/
+.ipynb_checkpoints/
+.DS_Store
